@@ -27,78 +27,6 @@ Je suis le développeur backend principal du **portail unifié des services USSD
 
 <br>
 
-## Projets choisis
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [togo-geo-spring-boot-starter](https://github.com/0xbignuel/togo-geo-spring-boot-starter)
-<sub>OPEN SOURCE · MAVEN CENTRAL</sub>
-
-Les régions, préfectures, communes et cantons du Togo dans une application Spring Boot. Une seule dépendance à ajouter : pas de base de données, pas de configuration, pas d'API externe.
-
-```xml
-<dependency>
-  <groupId>io.github.emanou02</groupId>
-  <artifactId>togo-geo-spring-boot-starter</artifactId>
-  <version>0.2.0</version>
-</dependency>
-```
-
-<sub>Java · Spring Boot 3 · Python (ingestion des données)</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### Upfund
-<sub>FINTECH · FINANCEMENT PARTICIPATIF</sub>
-
-Une plateforme de financement participatif pensée pour le Togo, avec les moyens de paiement locaux.
-
-- Paiements par **FedaPay**. Un **verrou pessimiste** sur chaque contribution garantit qu'un webhook reçu deux fois n'est compté qu'une fois
-- Le montant payé est comparé au montant attendu avant d'être crédité
-- Les fonds sont débloqués **par jalons**, et une tâche planifiée lance les remboursements des campagnes expirées
-- Les règles financières sont couvertes par des tests **JUnit**
-
-<sub>Spring Boot · Spring Security · JPA · JUnit</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Rokastock
-<sub>SAAS · GESTION DE STOCK MULTI-DÉPÔTS</sub>
-
-- **Isolation stricte** de chaque dépôt : il est lu dans le compte de l'utilisateur, jamais dans un en-tête HTTP
-- Une requête sans dépôt identifié **échoue** au lieu de tout renvoyer
-- Le serveur recalcule chaque vente et **fige le prix** sur la ligne
-- Chaque mouvement de stock est historisé, et un journal d'audit masque les champs sensibles
-
-<sub>Spring Boot · Angular · JWT</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### [ANONYMIS](https://github.com/0xbignuel/ANONYMIS)
-<sub>IA · DONNÉES SENSIBLES</sub>
-
-Un moteur local qui détecte et masque les données sensibles (NER et expressions régulières) avant qu'un texte ne soit envoyé à un modèle d'IA.
-
-### [encryptor](https://github.com/0xbignuel/encryptor)
-<sub>SÉCURITÉ</sub>
-
-Un chiffrement hybride **AES + RSA** en Java.
-
-<sub>Python · NLP · Java</sub>
-
-</td>
-</tr>
-</table>
-
-<br>
-
 ## Stack
 
 <p>
@@ -108,24 +36,12 @@ Un chiffrement hybride **AES + RSA** en Java.
   </picture>
 </p>
 
-| | |
-|---|---|
-| **Backend** | Java 17+, Spring Boot, Spring Security / JWT, Spring Data JPA, Flyway |
-| **Données & messagerie** | PostgreSQL, MySQL, Redis, Kafka, RabbitMQ |
-| **Tests & livraison** | JUnit 5, Mockito, Testcontainers, Docker, CI/CD, Dokploy |
-| **Frontend** | Angular, TypeScript, React, React Native |
-| **Python** | FastAPI, Django, NLP |
-
 <br>
 
-## Parcours
+## Formation
 
-| | |
-|---|---|
-| **2025 – aujourd'hui** | Développeur Full Stack · **Wirepick** |
-| **2024 – aujourd'hui** | Créateur de contenu bénévole · **Oozons** : articles, tutoriels et webinaires |
-| **2022 – 2025** | Licence Génie Logiciel · **IPNET Institute of Technology** · prix du *Meilleur projet* (2025) et de l'*Excellence académique* (2024) |
-| **Certifications** | Introduction to Back-End Development (Coursera) · Agile & Predictive Project Management · Data Science Orientation (IBM) |
+**Licence Génie Logiciel** · IPNET Institute of Technology (2022 – 2025) · prix du *Meilleur projet* 2025
+<br><sub>Certifications : Back-End Development (Coursera) · Agile & Predictive Project Management · Data Science Orientation (IBM)</sub>
 
 <br>
 
