@@ -18,28 +18,28 @@
   <clipPath id="r"><rect width="1280" height="320" rx="16"/></clipPath><rect x="0" y="0" width="1280" height="4" fill="url(#accent)" clip-path="url(#r)"/>
 
   <!-- identité -->
-  <text x="64" y="92" font-size="15" font-weight="600" letter-spacing="3.5" fill="#6DB33F">INGÉNIEUR BACKEND · LOMÉ, TOGO</text>
+  <text x="64" y="92" font-size="15" font-weight="600" letter-spacing="3.5" fill="#6DB33F">INGÉNIEUR BACKEND  |  LOMÉ, TOGO</text>
   <text x="62" y="160" font-size="60" font-weight="700" fill="#e6edf3" letter-spacing="-1">Emmanuel AHIABOR</text>
   <text x="64" y="204" font-size="22" fill="#8b949e">API, microservices et plateformes en Java / Spring Boot,</text>
   <text x="64" y="234" font-size="22" fill="#8b949e">avec l’interface Angular qui va avec.</text>
   <g class="mono" font-size="14" fill="#8b949e">
     <circle cx="70" cy="273" r="5" fill="#6DB33F" class="pulse"/>
-    <text x="84" y="278">Full Stack @ Wirepick · USSD · Voice · WhatsApp · SMS</text>
+    <text x="84" y="278">Full Stack @ Wirepick  |  USSD, Voice, WhatsApp, SMS</text>
   </g>
 
   <!-- architecture -->
   <g class="mono" font-size="14">
     <rect x="800" y="64" width="176" height="56" rx="10" fill="#161b22" stroke="#DD0031" stroke-width="1.5"/>
     <text x="888" y="90" text-anchor="middle" fill="#e6edf3" font-weight="600">Angular</text>
-    <text x="888" y="108" text-anchor="middle" fill="#8b949e" font-size="11">admin · client</text>
+    <text x="888" y="108" text-anchor="middle" fill="#8b949e" font-size="11">admin, client</text>
 
     <rect x="1040" y="132" width="196" height="56" rx="10" fill="#161b22" stroke="#6DB33F" stroke-width="1.5"/>
     <text x="1138" y="158" text-anchor="middle" fill="#e6edf3" font-weight="600">Spring Boot API</text>
-    <text x="1138" y="176" text-anchor="middle" fill="#8b949e" font-size="11">JWT · OTP · REST</text>
+    <text x="1138" y="176" text-anchor="middle" fill="#8b949e" font-size="11">JWT, OTP, REST</text>
 
     <rect x="800" y="200" width="176" height="56" rx="10" fill="#161b22" stroke="#4F8EF7" stroke-width="1.5"/>
-    <text x="888" y="226" text-anchor="middle" fill="#e6edf3" font-weight="600">PostgreSQL · MySQL</text>
-    <text x="888" y="244" text-anchor="middle" fill="#8b949e" font-size="11">Kafka · Redis</text>
+    <text x="888" y="226" text-anchor="middle" fill="#e6edf3" font-weight="600">PostgreSQL, MySQL</text>
+    <text x="888" y="244" text-anchor="middle" fill="#8b949e" font-size="11">Kafka, Redis</text>
 
     <path d="M976 92 C1020 92 1030 132 1060 132" fill="none" stroke="#DD0031" stroke-width="1.6" class="flow"/>
     <path d="M1060 188 C1030 188 1020 228 976 228" fill="none" stroke="#4F8EF7" stroke-width="1.6" class="flow"/>
