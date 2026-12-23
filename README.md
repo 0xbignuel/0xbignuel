@@ -65,7 +65,7 @@ Je suis le développeur backend principal du **portail unifié des services USSD
 
 <p>
   <img height="165" alt="Statistiques GitHub" src="https://github-readme-stats.vercel.app/api?username=0xbignuel&show_icons=true&hide_border=true&bg_color=00000000&title_color=6DB33F&icon_color=6DB33F&text_color=8b949e&hide_title=false&count_private=true">
-  <img height="165" alt="Langages principaux" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xbignuel&layout=compact&hide_border=true&bg_color=00000000&title_color=6DB33F&text_color=8b949e&langs_count=5&hide=python,html,css,jupyter%20notebook">
+  <img height="165" alt="Langages principaux" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xbignuel&layout=compact&hide_border=true&bg_color=00000000&title_color=6DB33F&text_color=8b949e&langs_count=6">
 </p>
 
 <sub>Ouvert aux missions freelance et aux postes backend Java / Spring Boot. Le plus simple pour me joindre : [LinkedIn](https://linkedin.com/in/koffi-emmanuel-ahiabor).</sub>
