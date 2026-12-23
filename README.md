@@ -1,97 +1,137 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img alt="Emmanuel AHIABOR, ingénieur backend Java / Spring Boot" src="./assets/header-light.svg" width="100%">
+</picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6DB33F,100:DD0031&height=180&section=header&text=Salut,%20moi%20c'est%20BigNuel%20👋&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
+<p>
+  <a href="https://e-ahiabor.pages.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-e--ahiabor.pages.dev-6DB33F?style=flat-square&labelColor=161b22"></a>
+  <a href="https://linkedin.com/in/koffi-emmanuel-ahiabor"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-koffi--emmanuel--ahiabor-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=161b22"></a>
+  <a href="https://x.com/manouking_02"><img alt="X" src="https://img.shields.io/badge/X-@manouking__02-e6edf3?style=flat-square&logo=x&logoColor=white&labelColor=161b22"></a>
+  <img alt="Disponible" src="https://img.shields.io/badge/Disponible-freelance%20%26%20poste-DD0031?style=flat-square&labelColor=161b22">
+</p>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6DB33F&center=true&vCenter=true&width=600&lines=Développeur+Backend+Java+%E2%98%95;Spring+Boot+%7C+API+REST+%7C+Microservices;Frontend+avec+Angular+%F0%9F%85%B0%EF%B8%8F;Code+propre+%26+architecture+solide" alt="Typing SVG" /></a>
+Je conçois des API et des microservices **Java / Spring Boot**, et je construis l'interface **Angular** qui va avec quand le projet le demande. Je travaille surtout sur des sujets où une erreur coûte cher : paiements, isolation des données entre clients, données sensibles, messagerie à fort volume.
 
-</div>
+<br>
 
----
+## En ce moment · Wirepick
 
-### 🚀 À propos de moi
+Je suis le développeur backend principal du **portail unifié des services USSD, Voice, WhatsApp et SMS** de [Wirepick](https://wirepick.com/), utilisé par les équipes internes et par les clients.
 
-```java
-@RestController
-@RequestMapping("/api/me")
-public class AboutMe {
-
-    @GetMapping
-    public Developer whoAmI() {
-        return Developer.builder()
-                .role("Développeur Backend Java / Fullstack")
-                .backend(List.of("Java", "Spring Boot", "Spring Security", "JPA / Hibernate"))
-                .frontend(List.of("Angular", "TypeScript", "RxJS"))
-                .databases(List.of("PostgreSQL", "MySQL", "MongoDB"))
-                .currentlyLearning("Architecture microservices & Cloud")
-                .funFact("Je transforme le café en API REST ☕ ➜ 🚀")
-                .build();
-    }
-}
+```
+ Angular (admin)  ─┐                                  ┌─  USSD     · statistiques, simulation de scénarios
+                   ├──►  API Spring Boot (Java 17)  ──┼─  Voice    · campagnes TTS
+ Angular (client) ─┘     JWT séparés · OTP            ├─  WhatsApp · campagnes
+                         6 bases MySQL                └─  SMS      · messages par opérateur
 ```
 
-- 🔭 Je construis des **API REST** robustes et sécurisées avec **Spring Boot**
-- 🅰️ Je crée des interfaces modernes et réactives avec **Angular**
-- 🌱 J'apprends actuellement les **microservices**, **Docker** et **Kubernetes**
-- 💬 Parle-moi de **Java**, **Spring**, **Angular** ou d'architecture logicielle
-- ⚡ J'aime le code propre, les tests et les principes **SOLID**
+<br>
 
----
+## Projets choisis
 
-### 🛠️ Stack technique
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Backend**
+### [togo-geo-spring-boot-starter](https://github.com/0xbignuel/togo-geo-spring-boot-starter)
+<sub>OPEN SOURCE · MAVEN CENTRAL</sub>
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+Les régions, préfectures, communes et cantons du Togo dans une application Spring Boot. Une seule dépendance à ajouter : pas de base de données, pas de configuration, pas d'API externe.
 
-**Frontend**
+```xml
+<dependency>
+  <groupId>io.github.emanou02</groupId>
+  <artifactId>togo-geo-spring-boot-starter</artifactId>
+  <version>0.2.0</version>
+</dependency>
+```
 
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=for-the-badge&logo=reactivex&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white)
+<sub>Java · Spring Boot 3 · Python (ingestion des données)</sub>
 
-**Bases de données**
+</td>
+<td width="50%" valign="top">
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+### Upfund
+<sub>FINTECH · FINANCEMENT PARTICIPATIF</sub>
 
-**DevOps & outils**
+Une plateforme de financement participatif pensée pour le Togo, avec les moyens de paiement locaux.
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+- Paiements par **FedaPay**. Un **verrou pessimiste** sur chaque contribution garantit qu'un webhook reçu deux fois n'est compté qu'une fois
+- Le montant payé est comparé au montant attendu avant d'être crédité
+- Les fonds sont débloqués **par jalons**, et une tâche planifiée lance les remboursements des campagnes expirées
+- Les règles financières sont couvertes par des tests **JUnit**
 
----
+<sub>Spring Boot · Spring Security · JPA · JUnit</sub>
 
-### 📊 Statistiques GitHub
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<div align="center">
+### Rokastock
+<sub>SAAS · GESTION DE STOCK MULTI-DÉPÔTS</sub>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=BigNuel&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BigNuel&layout=compact&theme=tokyonight&hide_border=true" />
+- **Isolation stricte** de chaque dépôt : il est lu dans le compte de l'utilisateur, jamais dans un en-tête HTTP
+- Une requête sans dépôt identifié **échoue** au lieu de tout renvoyer
+- Le serveur recalcule chaque vente et **fige le prix** sur la ligne
+- Chaque mouvement de stock est historisé, et un journal d'audit masque les champs sensibles
 
-<img src="https://streak-stats.demolab.com?user=BigNuel&theme=tokyonight&hide_border=true" />
+<sub>Spring Boot · Angular · JWT</sub>
 
-</div>
+</td>
+<td width="50%" valign="top">
 
----
+### [ANONYMIS](https://github.com/0xbignuel/ANONYMIS)
+<sub>IA · DONNÉES SENSIBLES</sub>
 
-### 🤝 Me contacter
+Un moteur local qui détecte et masque les données sensibles (NER et expressions régulières) avant qu'un texte ne soit envoyé à un modèle d'IA.
 
-<div align="center">
+### [encryptor](https://github.com/0xbignuel/encryptor)
+<sub>SÉCURITÉ</sub>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TON-PROFIL)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:TON-EMAIL)
-![Profile views](https://komarev.com/ghpvc/?username=BigNuel&color=6DB33F&style=for-the-badge&label=Visites)
+Un chiffrement hybride **AES + RSA** en Java.
 
-</div>
+<sub>Python · NLP · Java</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:DD0031,100:6DB33F&height=100&section=footer" width="100%" />
+</td>
+</tr>
+</table>
+
+<br>
+
+## Stack
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,angular,ts,postgres,mysql,redis,kafka,rabbitmq,docker,githubactions,react,py,fastapi&theme=dark&perline=14">
+    <img alt="Java, Spring, Angular, TypeScript, PostgreSQL, MySQL, Redis, Kafka, RabbitMQ, Docker, GitHub Actions, React, Python, FastAPI" src="https://skillicons.dev/icons?i=java,spring,angular,ts,postgres,mysql,redis,kafka,rabbitmq,docker,githubactions,react,py,fastapi&theme=light&perline=14">
+  </picture>
+</p>
+
+| | |
+|---|---|
+| **Backend** | Java 17+, Spring Boot, Spring Security / JWT, Spring Data JPA, Flyway |
+| **Données & messagerie** | PostgreSQL, MySQL, Redis, Kafka, RabbitMQ |
+| **Tests & livraison** | JUnit 5, Mockito, Testcontainers, Docker, CI/CD, Dokploy |
+| **Frontend** | Angular, TypeScript, React, React Native |
+| **Python** | FastAPI, Django, NLP |
+
+<br>
+
+## Parcours
+
+| | |
+|---|---|
+| **2025 – aujourd'hui** | Développeur Full Stack · **Wirepick** |
+| **2024 – aujourd'hui** | Créateur de contenu bénévole · **Oozons** : articles, tutoriels et webinaires |
+| **2022 – 2025** | Licence Génie Logiciel · **IPNET Institute of Technology** · prix du *Meilleur projet* (2025) et de l'*Excellence académique* (2024) |
+| **Certifications** | Introduction to Back-End Development (Coursera) · Agile & Predictive Project Management · Data Science Orientation (IBM) |
+
+<br>
+
+<p>
+  <img height="165" alt="Statistiques GitHub" src="https://github-readme-stats.vercel.app/api?username=0xbignuel&show_icons=true&hide_border=true&bg_color=00000000&title_color=6DB33F&icon_color=6DB33F&text_color=8b949e&hide_title=false&count_private=true">
+  <img height="165" alt="Langages principaux" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xbignuel&layout=compact&hide_border=true&bg_color=00000000&title_color=6DB33F&text_color=8b949e&langs_count=6">
+</p>
+
+<sub>Ouvert aux missions freelance et aux postes backend Java / Spring Boot. Le plus simple pour me joindre : [LinkedIn](https://linkedin.com/in/koffi-emmanuel-ahiabor).</sub>
